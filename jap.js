@@ -77,8 +77,25 @@ function toggleTimer() {
     }
 }
 
-function handleJapTap() {
+function spawnFloatingText(event) {
+    const naam = document.createElement("span");
+    naam.className = "floating-naam";
+    naam.textContent = "राधा";
+
+    naam.style.left = event.clientX + "px";
+    naam.style.top = event.clientY + "px";
+
+    document.body.appendChild(naam);
+
+    setTimeout(function () {
+        naam.remove();
+    }, 1000);
+}
+
+function handleJapTap(event) {
     startTimer();
+    spawnFloatingText(event);
+
     currentCount++;
     totalJapa++;
 

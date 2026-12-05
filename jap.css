@@ -233,4 +233,26 @@ body {
     user-select: none;
     box-shadow: 0 4px 12px rgba(74, 29, 122, 0.08);
 }
+.floating-naam {
+    position: fixed;
+    pointer-events: none; /* Prevents the floating text from blocking rapid taps */
+    font-size: 1.35rem;
+    font-weight: 800;
+    color: #a41fd1; /* Vibrant devotional pink matching your video */
+    transform: translate(-50%, -50%);
+    animation: floatUpFade 1s ease-out forwards;
+    z-index: 999;
+    user-select: none;
+}
+
+@keyframes floatUpFade {
+    0% {
+        opacity: 1;
+        transform: translate(-50%, -50%) scale(0.9);
+    }
+    100% {
+        opacity: 0;
+        transform: translate(-50%, -130px) scale(1.15);
+    }
+}
 
