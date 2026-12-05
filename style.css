@@ -1082,3 +1082,114 @@ button:hover {
     transform: translate(50px, 20px) scale(1) rotate(0deg);
   }
 }
+/* Stage 1: Harmonized Cream & Soft Gold Banner */
+.journey-banner {
+    position: relative;
+    border-radius: 24px;
+    padding: 48px 44px;
+    overflow: hidden;
+    /* Blends your upper card's cream (#fdf8ea) into soft temple gold (#f7e3b5) */
+    background-color: #fdf8ea;
+    background-image: 
+        linear-gradient(90deg, rgba(253, 248, 234, 0.97) 0%, rgba(252, 241, 212, 0.90) 52%, rgba(247, 224, 172, 0.35) 100%),
+        url('Photo/devtional.jpg');
+    background-position: right center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    border: 1px solid #ead8a6;
+    box-shadow: 0 12px 30px rgba(74, 29, 122, 0.08);
+}
+
+.banner-content {
+    width: 54%;
+    max-width: 520px;
+    text-align: left;
+    font-family: Georgia, 'Times New Roman', serif;
+}
+
+/* Matches your upper card's deep plum heading */
+.banner-content h2 {
+    margin: 0 0 10px;
+    font-size: clamp(2rem, 3.8vw, 2.75rem);
+    color: #4a1d7a;
+    line-height: 1.15;
+}
+
+/* Warm antique gold subheading to bridge cream and purple */
+.banner-content h3 {
+    margin: 0 0 16px;
+    font-size: clamp(1.15rem, 2vw, 1.45rem);
+    color: #8a5a12;
+    font-weight: 700;
+}
+
+/* Soft dark-plum/charcoal body text for comfortable reading */
+.banner-content p {
+    margin: 0 0 28px;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    color: #4e4459;
+}
+
+/* 1. Adds Left & Right Spacing to Match Your Upper Cards */
+.devotional-wrapper {
+    width: calc(100% - 32px); /* Guarantees 16px space on both left and right on mobile */
+    max-width: 1100px;        /* Matches standard container width on desktop */
+    margin: 40px auto;        /* Centers the box with equal left & right space */
+    box-sizing: border-box;
+}
+
+/* 2. Soft, Elegant Button that Fits a Light Background */
+.start-btn {
+    padding: 13px 30px;
+    font-family: system-ui, -apple-system, sans-serif;
+    font-size: 1.02rem;
+    font-weight: 700;
+    color: #4a1d7a; /* Deep plum text matching your heading */
+    background: linear-gradient(180deg, #ffffff 0%, #faecc8 100%); /* Soft ivory-to-gold tint */
+    border: 1.5px solid #d4a017; /* Delicate temple-gold border */
+    border-radius: 999px;
+    box-shadow: 0 6px 16px rgba(180, 125, 25, 0.14);
+    cursor: pointer;
+    transition: transform 0.15s ease, background 0.15s ease, box-shadow 0.15s ease;
+}
+
+.start-btn:hover {
+    background: linear-gradient(180deg, #f9bf10 0%, #d0ae58 100%);
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgba(180, 125, 25, 0.20);
+}
+
+.start-btn:active {
+    transform: scale(0.97);
+}
+
+
+/* Tablet View */
+@media (max-width: 900px) {
+    .journey-banner {
+        background-image: 
+            linear-gradient(90deg, rgba(253, 248, 234, 0.96) 50%, rgba(252, 241, 212, 0.65) 100%),
+            url('Photo/devtional.jpg');
+    }
+
+    .banner-content {
+        width: 75%;
+    }
+}
+
+/* Mobile View (Matches your screenshot's vertical phone layout) */
+@media (max-width: 600px) {
+    .journey-banner {
+        padding: 32px 24px 210px;
+        background-image: 
+            linear-gradient(180deg, #fdf8ea 56%, rgba(253, 248, 234, 0.15) 82%),
+            url('Photo/devtional.jpg');
+        background-position: right bottom;
+        background-size: 145% auto;
+    }
+
+    .banner-content {
+        width: 100%;
+    }
+}
