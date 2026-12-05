@@ -12,6 +12,7 @@ const countEl = document.getElementById("japCount");
 const malaEl = document.getElementById("malaCount");
 const totalEl = document.getElementById("totalJapa");
 const japCard = document.getElementById("japCard");
+const japCircle = document.getElementById("japCircle");
 const progressFill = document.getElementById("progressFill");
 const goalText = document.getElementById("goalText");
 const backHomeBtn = document.getElementById("backHomeBtn");
@@ -28,6 +29,9 @@ function updateScreen() {
     countEl.textContent = currentCount;
     malaEl.textContent = malaCount;
     totalEl.textContent = totalJapa.toLocaleString();
+
+    const degrees = (currentCount / 108) * 360;
+    japCircle.style.background = `conic-gradient(#f97316 ${degrees}deg, #e5e7eb ${degrees}deg)`;
 
     const percentage = Math.min((totalJapa / dailyGoal) * 100, 100);
     progressFill.style.width = percentage + "%";
