@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Naam Jap</title>
+    <link rel="stylesheet" href="jap.css">
+</head>
+<body>
+
+    <main class="jap-page">
+        <header class="jap-top-bar">
+            <button type="button" class="back-home-btn" id="backHomeBtn">← Back to Home</button>
+            <span class="greeting-text">Radhe Radhe 🙏</span>
+        </header>
+
+        <section class="jap-section">
+            <h2>Daily Naam Jap</h2>
+            <p class="jap-subtitle">Chant with devotion and focus</p>
+
+            <div class="jap-card" id="japCard" role="button" tabindex="0">
+                <div id="japCircle" class="counter-circle">
+                    <span id="japCount" class="jap-count">0</span>
+                    <span class="circle-sub">/ 108</span>
+                </div>
+
+                <div class="jap-label">Tap anywhere on card to chant</div>
+
+                <div class="stats-container">
+                    <div class="stat-card">
+                        <p>Malas</p>
+                        <h3 id="malaCount">0</h3>
+                    </div>
+                    <div class="stat-card">
+                        <p>Total Japa</p>
+                        <h3 id="totalJapa">0</h3>
+                    </div>
+                </div>
+
+                <div class="goal-container">
+                    <div class="goal-header">
+                        <span>Daily Goal Progress</span>
+                        <span id="goalText">0 / 1,728 Japs</span>
+                    </div>
+                    <div class="progress-track">
+                        <div class="progress-fill" id="progressFill"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="jap.js"></script>
+</body>
+</html>
