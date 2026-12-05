@@ -16,4 +16,5 @@ A simple, responsive website for Shri Radha Govind Satsang Ashram (Radha Krishna
   
 🚀 Run Locally
 Open index.html in your browser, or use Live Server in VS Code.
-or run through: github pages 
+or run through: 
+https://natwar08-a108y.github.io/Beautiful-Temple-Website/
