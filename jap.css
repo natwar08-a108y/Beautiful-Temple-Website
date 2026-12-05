@@ -177,3 +177,60 @@ body {
     border-radius: 999px;
     transition: width 0.25s ease;
 }
+.target-setter {
+    display: flex;
+    gap: 8px;
+    margin-top: 16px;
+}
+
+.target-setter input {
+    flex: 1;
+    padding: 10px 14px;
+    font-size: 0.9rem;
+    border: 1.5px solid #e0d6ff;
+    border-radius: 12px;
+    outline: none;
+    color: #1e293b;
+}
+
+.target-setter input:focus {
+    border-color: #7c5cff;
+}
+
+.target-setter button {
+    padding: 10px 18px;
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: #4a1d7a;
+    background: #faecc8;
+    border: 1.5px solid #d4a017;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: background 0.15s ease;
+}
+
+.target-setter button:hover {
+    background: #f5dfa6;
+}
+
+.target-msg {
+    margin-top: 6px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: #15803d;
+    min-height: 16px;
+}
+.timer-badge {
+    padding: 8px 14px;
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: #4a1d7a;
+    background: #fffaf0;
+    border: 1.5px solid #d4a017;
+    border-radius: 999px;
+    font-variant-numeric: tabular-nums;
+    cursor: pointer;
+    user-select: none;
+    box-shadow: 0 4px 12px rgba(74, 29, 122, 0.08);
+}
+
