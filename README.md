@@ -7,10 +7,13 @@ A simple, responsive website for Shri Radha Govind Satsang Ashram (Radha Krishna
 - 🛕 Explore — Temple history and Darshan gallery
 - 🗓️ Daily Schedule — Seva timings and festival information
 - 📝 Visit Form — Temple visit pre-registration
+- 📿 Naam Jap — Daily Naam Jap counter, custom mala goal, and sadhana timer
   
 🧰 Tech Stack
 - HTML5
 - CSS3 — responsive layouts and styling
+- JavaScript — Naam Jap counter, timer, and localStorage
   
 🚀 Run Locally
 Open index.html in your browser, or use Live Server in VS Code.
+or run through: github pages 
