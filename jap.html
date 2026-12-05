@@ -11,8 +11,11 @@
     <main class="jap-page">
         <header class="jap-top-bar">
             <button type="button" class="back-home-btn" id="backHomeBtn">← Back to Home</button>
-            <span class="greeting-text">Radhe Radhe 🙏</span>
+            <div class="timer-badge" id="japTimer" title="Tap to pause/resume timer">
+                ⏱ <span id="timerDisplay">00:00</span>
+            </div>
         </header>
+
 
         <section class="jap-section">
             <h2>Daily Naam Jap</h2>
@@ -24,7 +27,7 @@
                     <span class="circle-sub">/ 108</span>
                 </div>
 
-                <div class="jap-label">Tap anywhere on card to chant</div>
+                <div class="jap-label"></div>
 
                 <div class="stats-container">
                     <div class="stat-card">
@@ -45,7 +48,14 @@
                     <div class="progress-track">
                         <div class="progress-fill" id="progressFill"></div>
                     </div>
+
+                    <div class="target-setter" id="targetSetter">
+                        <input type="number" id="targetInput" placeholder="Target Malas (e.g. 16)" min="1" max="1000">
+                        <button type="button" id="updateTargetBtn">Set Goal</button>
+                    </div>
+                    <p id="targetMessage" class="target-msg"></p>
                 </div>
+
             </div>
         </section>
     </main>
